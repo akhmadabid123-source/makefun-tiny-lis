@@ -1,4 +1,5 @@
-from bisect import*;from glob import glob
+from bisect import*
+from glob import glob
 f=glob('/input/*')[0];a=map(int,open(f).read().split());next(a);o=''
 for n in a:
  d=[]
